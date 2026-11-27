@@ -10,3 +10,5 @@ First step, we need to detect if something is red on the video itself
 27/11/2026
 We currently have the baseline for the video working, and we can recognize the color red.
 Our goal for today (among others) will be to try a way to recognize actual red circles)
+
+Thanks to a new code, we can now adjust the camera focus sudo python3 fpcus.py 0 (0 being the focus amount)
